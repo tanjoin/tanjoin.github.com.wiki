@@ -1,0 +1,2 @@
+- [JALマイレージバンク -Amazon.co.jp 特集](https://www.jal.co.jp/jmb/partner/feature/200186/)
+- [Amazon.co.jp - dカード ポイントUPモール](http://docomo.pointupmall.com/shop/768/) (dカード利用必須)
