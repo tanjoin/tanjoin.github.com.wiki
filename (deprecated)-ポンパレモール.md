@@ -1,7 +1,0 @@
-- [A8セルフバック](http://pub.a8.net/a8v2/selfback/asIndexAction.do)
-- [ドコモ口座キャッシュゲットモール](https://docomo-cashgetmall.com/programs/detail/269)
-- [dカード ポイントUPモール](http://docomo.pointupmall.com/shop/1326/)
-- [Tモール](http://tmall.tsite.jp/B_3.php?SHOP_ID=10700&scid=search_txt)
-- [JALマイレージバンク](https://partner.jal.co.jp/site/shop1/?tp=15029)
-- [ハピタス](http://hapitas.jp/item/detail/itemid/47979/apn/search)
-- [CLUB Panasonicコイン](http://mallcoin-club.panasonic.jp/coinmall/shop/1326/)
